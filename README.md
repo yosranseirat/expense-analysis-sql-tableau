@@ -6,7 +6,7 @@
 
 👉 **[View the interactive Tableau dashboard](PASTE_TABLEAU_PUBLIC_LINK_HERE)**
 
-![Dashboard](images/dashboard.png)
+![Dashboard](Dashboard.png)
 
 ---
 
