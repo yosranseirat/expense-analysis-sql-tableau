@@ -1,0 +1,11 @@
+﻿expense_date,department,category,amount
+2026-01-06,IT,Software,8000
+2026-01-21,IT,Software,2000
+2026-02-06,IT,Software,8500
+2026-02-21,IT,Software,3500
+2026-01-12,IT,Training,200
+2026-02-12,IT,Training,500
+2026-01-17,Operations,Shipping,6000
+2026-02-17,Operations,Shipping,4800
+2026-01-23,Operations,Supplies,900
+2026-02-23,Operations,Supplies,1050
