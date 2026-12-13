@@ -1,0 +1,5 @@
+department,category,january,february,dollar_change,percent_change
+IT,Software,10000.0,12000.0,2000.0,0.2
+Operations,Shipping,6000.0,4800.0,-1200.0,-0.2
+IT,Training,200.0,500.0,300.0,1.5
+Operations,Supplies,900.0,1050.0,150.0,0.1667
